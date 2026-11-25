@@ -52,9 +52,9 @@ class MetadataDict(TypedDict):
     index: int
     size: int
     orig_data_size: int
-    checksum_type: str
-    checksum: str  # hex-encoded
-    checksum_mismatch: bool
+    chksum_type: str
+    chksum: str  # hex-encoded
+    chksum_mismatch: bool
     backend_id: str
     backend_version: int
 
