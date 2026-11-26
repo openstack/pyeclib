@@ -1012,7 +1012,7 @@ class BackendsEnabledMetaclass(type):
 
             def dummy(self, ec_type=ec_type):
                 if ec_type not in VALID_EC_TYPES:
-                    raise unittest.SkipTest
+                    raise unittest.SkipTest(f"{ec_type} backend not available")
                 if ec_type == "shss":
                     k = 10
                     m = 4
